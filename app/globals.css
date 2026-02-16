@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply text-slate-100 antialiased;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(180deg, #1c1c1c 0%, #141414 100%);
+  min-height: 100vh;
+}
+
+input[type='range'] {
+  accent-color: #ff9f1c;
+}
+
+input,
+select,
+button {
+  border-radius: 4px;
+}
+
+.ableton-panel {
+  background: linear-gradient(180deg, #2b2b2b 0%, #222 100%);
+  border: 1px solid #3a3a3a;
+}
+
+.ableton-strip {
+  background: linear-gradient(180deg, #3a3a3a 0%, #2f2f2f 100%);
+  border: 1px solid #4a4a4a;
+}
+
+.ableton-label {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #9ca3af;
+}
